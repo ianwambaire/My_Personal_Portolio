@@ -29,11 +29,15 @@ export const projects = [
     alt: "PowerFlow electricity forecast dashboard",
     type: "Data Engineering",
     description:
-      "An automated data pipeline concept for ingesting, cleaning, storing, analyzing, and forecasting electricity market data using DataOps and MLOps practices.",
-    tech: ["Python", "MLflow", "Pandas", "APIs", "Machine Learning"],
+      "PowerFlow forecasts hourly electricity prices for the next 24 hours in Germany and Luxembourg. A Python and Prefect pipeline validates market and weather data. FastAPI serves forecasts, anomalies and pipeline health to a React dashboard. I deployed it on AWS EC2 with S3 storage and Cognito sign-in.",
+    tech: [
+      "Python", "Prefect", "pandas", "scikit-learn", "MLflow",
+      "FastAPI", "React", "TypeScript", "SQLite", "Nginx",
+      "AWS EC2", "Amazon S3", "Amazon Cognito", "Docker", "GitHub Actions",
+    ],
     impact:
-      "Built to reduce manual pipeline work and support better data quality, forecasting, and analytics.",
-    repo: "https://github.com/ianwambaire/Electricity_Trading_Pipeline",
+      "The dashboard lets analysts explore 69,121 hourly observations and 692 flagged anomalies. It shows the age of forecast inputs and labels seasonal estimates when the primary forecast expires.",
+    repo: "https://github.com/ianwambaire/Electricity_Trading_Pipeline#dashboard-walkthrough",
     featured: true,
     architecture: ["Ingest", "Clean", "Store", "Analyze", "Forecast"],
   },
