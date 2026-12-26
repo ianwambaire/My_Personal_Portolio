@@ -1,6 +1,6 @@
 export const profile = {
   name: "Ian Wambaire",
-  role: "Computer Science Student",
+  role: "Computer Science · Expected graduation July 2027",
   headline:
     "I build practical software, data pipelines, and interactive web experiences from mobile apps to automated analytics systems.",
   location: "Nairobi, Kenya",

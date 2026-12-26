@@ -100,7 +100,7 @@ export default function App() {
         </section>
         <section id="about">
           <h2>About</h2>
-          <p>I study computer science at Strathmore University in Nairobi. My work spans mobile development, data analysis and public reporting tools.</p>
+          <p>I’ve completed my computer science studies at Strathmore University in Nairobi and expect to graduate in July 2027. My work spans mobile development, data analysis and public reporting tools.</p>
           <p>{hobbies.map(hobby => hobby.description).join(" ")}</p>
         </section>
         <section id="experience">
