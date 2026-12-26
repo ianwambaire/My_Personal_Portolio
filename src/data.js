@@ -12,7 +12,21 @@ export const profile = {
 
 export const projects = [
   {
-    title: "Electricity Trading Data Pipeline",
+    title: "Make Kenya Clean",
+    image: "kenya.webp",
+    alt: "Make Kenya Clean homepage",
+    type: "Civic Technology",
+    description: "Residents can report water leaks, blocked drains and waste problems, then track the response. A public map shows where issues are concentrated.",
+    tech: ["React", "Supabase", "GIS", "ESP32"],
+    repo: "https://github.com/ianwambaire/Make-Kenya-Clean",
+    demo: "https://make-kenya-clean.pages.dev/",
+    featured: true,
+    architecture: ["Report", "Map", "Verify", "Assign", "Resolve"],
+  },
+  {
+    title: "PowerFlow",
+    image: "powerflow.webp",
+    alt: "PowerFlow electricity forecast dashboard",
     type: "Data Engineering",
     description:
       "An automated data pipeline concept for ingesting, cleaning, storing, analyzing, and forecasting electricity market data using DataOps and MLOps practices.",
